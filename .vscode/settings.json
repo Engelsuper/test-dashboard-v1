@@ -17,5 +17,6 @@
     "**/.mypy_cache": true,
     "**/.ruff_cache": true
   },
-  "git.autofetch": false
+  "git.autofetch": false,
+  "r.lsp.promptToInstall": false
 }
